@@ -257,7 +257,18 @@ const App: React.FC = () => {
       )}
 
       <footer className="border-t border-[#362348] bg-[#1a1122] py-20 px-6 md:px-12 text-center">
-        <p className="text-[#ad92c9]/60 text-xs mt-8">Copyright © 2025 - MDH - versão 1.0 - desenvolvido por P.Volker</p>
+        <a 
+          href="http://www.mdh-hability.com" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 px-6 py-3 bg-[#2a1b38] border border-[#362348] rounded-full text-[#ad92c9] text-sm font-bold hover:bg-[#8013ec] hover:text-white hover:border-[#8013ec] transition-all mb-8 group"
+        >
+          <span>Conheça a MDH</span>
+          <svg className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+        <p className="text-[#ad92c9]/60 text-xs">Copyright © 2025 - MDH - versão 1.0 - desenvolvido por P.Volker</p>
       </footer>
     </div>
   );
