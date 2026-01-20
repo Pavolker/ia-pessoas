@@ -150,14 +150,14 @@ const App: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Column: Products Invite */}
-          <div className="relative group">
+          {/* Right Column: Manifesto */}
+          <div className="relative group" ref={manifestoRef}>
             <div className="absolute -inset-1 bg-gradient-to-r from-[#8013ec] to-[#ad92c9] rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
-            <div className="relative bg-[#2a1b38]/80 backdrop-blur-xl border border-[#362348] p-8 rounded-3xl overflow-hidden hover:border-[#8013ec]/50 transition-colors">
+            <div className="relative bg-[#2a1b38]/80 backdrop-blur-xl border border-[#362348] p-8 rounded-3xl overflow-hidden hover:border-[#8013ec]/50 transition-colors h-full flex flex-col">
               <div className="absolute top-0 right-0 p-4 opacity-10">
-                <svg width="120" height="120" viewBox="0 0 24 24" fill="currentColor" className="text-white transform rotate-12">
-                  <path d="M12 2L2 7l10 5 10-5-10-5zm0 9l2.5-1.25L12 8.5l-2.5 1.25L12 11zm0 2.5l-5-2.5-5 2.5L12 22l10-8.5-5-2.5-5 2.5z" />
-                </svg>
+                 <svg width="120" height="120" viewBox="0 0 24 24" fill="currentColor" className="text-white transform rotate-12">
+                   <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+                 </svg>
               </div>
 
               <div className="flex items-center gap-3 mb-6">
@@ -165,23 +165,33 @@ const App: React.FC = () => {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#8013ec] opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-3 w-3 bg-[#8013ec]"></span>
                 </span>
-                <span className="text-[#ad92c9] text-xs font-bold uppercase tracking-widest">Ecossistema MDH</span>
+                <span className="text-[#ad92c9] text-xs font-bold uppercase tracking-widest">Manifesto</span>
               </div>
 
-              <h3 className="text-2xl font-white font-bold text-white mb-4">Expanda sua visão</h3>
-              <p className="text-[#ad92c9] mb-8 text-sm leading-relaxed">
-                Nossas ferramentas de inteligência vão além do mapeamento. Descubra análises preditivas, relatórios de tendências e nossa comunidade exclusiva.
-              </p>
-
-              <div className="space-y-3">
-                <a href="http://mdh-hability.com" target="_blank" rel="noopener noreferrer" className="block w-full py-3 px-4 bg-[#1a1122] hover:bg-[#8013ec] border border-[#362348] hover:border-[#8013ec] rounded-xl text-white text-sm font-bold transition-all flex items-center justify-between group/link">
-                  <span>Informações sobre a empresa MDH</span>
-                  <svg className="w-4 h-4 text-[#ad92c9] group-hover/link:text-white transform group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path></svg>
-                </a>
-                <a href="#" className="block w-full py-3 px-4 bg-[#1a1122] hover:bg-[#8013ec] border border-[#362348] hover:border-[#8013ec] rounded-xl text-white text-sm font-bold transition-all flex items-center justify-between group/link">
-                  <span>Mais Tecnologias de IA</span>
-                  <svg className="w-4 h-4 text-[#ad92c9] group-hover/link:text-white transform group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path></svg>
-                </a>
+              <h3 className="text-2xl font-white font-bold text-white mb-4">Propósito Central</h3>
+              
+              <div className="overflow-y-auto max-h-[400px] pr-2 space-y-4 text-[#ad92c9] text-sm leading-relaxed text-justify custom-scrollbar">
+                <p className="font-bold text-white italic">
+                  "Apresentar a evolução da Inteligência Artificial a partir das pessoas que a constroem."
+                </p>
+                <p>
+                  Nenhum assunto tem mais postagens no mundo contemporâneo do que a ferramenta de inteligência artificial. São postagens variadas, que vão desde a informação dos últimos avanços da tecnologia, até o desastre iminente do seu uso, com a aniquilação da espécie humana.
+                </p>
+                <p>
+                  Entre um alarme e uma notícia jornalística ou científica, estão milhares de detalhes, sobre hardware, gastos de recursos naturais, até ondas de divórcios causados por esse interlocutor cibernético, que é capaz de encantar pessoas desiludidas.
+                </p>
+                <p>
+                  No mês de dezembro a "Time Magazine" publicou sua edição anual "THE 100 MOST INFLUENTIAL PEOPLE IN AI 2025". Aproveitamos o excelente trabalho da revista para aprofundar nosso conhecimento sobre essas pessoas que influenciaram o desenvolvimento da IA. Abordamos esse grupo como uma "amostra demográfica" de pessoas que estão, de uma forma ou de outra, do ponto de vista da revista, mergulhadas no uso, aplicação, avanço, monetização e comercialização da IA.
+                </p>
+                <p>
+                  Uma passada de olhos rápida pela lista deverá reconhecer, em primeiro lugar, a sua pluralidade - mérito para a revista. Por outro, algum estranhamento, já que o Papa consta na lista, com sua devida justificativa. De uma forma ou de outra, o ponto que nos animou a tratar do assunto através desse aplicativo, é a dimensão humana básica, essencial e óbvia que garante a existência e o impacto da tecnologia.
+                </p>
+                <p>
+                  Aprofundamos os dados da Time com mais de 13 outras variáveis, de modo que seja possível termos consciência e lucidez sobre o esforço humano que possibilita que a tecnologia tenha chegado onde chegou e, mais importante, onde poderá chegar. Afinal, o fazer concreto dessas pessoas, que evidentemente são apenas a ponta de vários icebergs, apenas indica a multidão de humanos empenhados dioturnamente no desenvolvimento dessa tecnologia.
+                </p>
+                <p className="font-bold text-white text-right pt-2">
+                  Paulo Volker
+                </p>
               </div>
             </div>
           </div>
@@ -237,37 +247,6 @@ const App: React.FC = () => {
             <p className="text-[#ad92c9] max-w-md mx-auto">A busca não retornou ninguém com esses critérios entre as {people.length} pessoas da base.</p>
           </div>
         )}
-      </section>
-
-      <section ref={manifestoRef} className="bg-[#2a1b38] py-32 px-6 md:px-12 scroll-mt-24">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-[#8013ec] text-xs font-black uppercase tracking-[0.4em] mb-8">Propósito Central</h2>
-          <div className="space-y-8 text-white">
-            <p className="text-3xl md:text-5xl font-black leading-tight italic">
-              "Apresentar a evolução da Inteligência Artificial a partir das pessoas que a constroem."
-            </p>
-            <div className="space-y-6 text-[#ad92c9] text-lg leading-relaxed pt-12 text-justify">
-              <p>
-                Nenhum assunto tem mais postagens no mundo contemporâneo do que a ferramenta de inteligência artificial. São postagens variadas, que vão desde a informação dos últimos avanços da tecnologia, até o desastre iminente do seu uso, com a aniquilação da espécie humana.
-              </p>
-              <p>
-                Entre um alarme e uma notícia jornalística ou científica, estão milhares de detalhes, sobre hardware, gastos de recursos naturais, até ondas de divórcios causados por esse interlocutor cibernético, que é capaz de encantar pessoas desiludidas.
-              </p>
-              <p>
-                No mês de dezembro a "Time Magazine" publicou sua edição anual "THE 100 MOST INFLUENTIAL PEOPLE IN AI 2025". Aproveitamos o excelente trabalho da revista para aprofundar nosso conhecimento sobre essas pessoas que influenciaram o desenvolvimento da IA. Abordamos esse grupo como uma "amostra demográfica" de pessoas que estão, de uma forma ou de outra, do ponto de vista da revista, mergulhadas no uso, aplicação, avanço, monetização e comercialização da IA.
-              </p>
-              <p>
-                Uma passada de olhos rápida pela lista deverá reconhecer, em primeiro lugar, a sua pluralidade - mérito para a revista. Por outro, algum estranhamento, já que o Papa consta na lista, com sua devida justificativa. De uma forma ou de outra, o ponto que nos animou a tratar do assunto através desse aplicativo, é a dimensão humana básica, essencial e óbvia que garante a existência e o impacto da tecnologia.
-              </p>
-              <p>
-                Aprofundamos os dados da Time com mais de 13 outras variáveis, de modo que seja possível termos consciência e lucidez sobre o esforço humano que possibilita que a tecnologia tenha chegado onde chegou e, mais importante, onde poderá chegar. Afinal, o fazer concreto dessas pessoas, que evidentemente são apenas a ponta de vários icebergs, apenas indica a multidão de humanos empenhados dioturnamente no desenvolvimento dessa tecnologia.
-              </p>
-              <p className="font-bold text-white mt-4 text-right">
-                Paulo Volker
-              </p>
-            </div>
-          </div>
-        </div>
       </section>
 
       {selectedPerson && (
