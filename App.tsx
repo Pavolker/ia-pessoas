@@ -9,6 +9,7 @@ import FilterBar from './components/FilterBar';
 import PersonDetail from './components/PersonDetail';
 import ImpactDashboard from './components/ImpactDashboard';
 import AnalyticsDashboard from './components/AnalyticsDashboard';
+import ForecastDashboard from './components/ForecastDashboard';
 import mdhLogo from './mdh.gif';
 import centauroLogo from './centauro.gif';
 
@@ -30,6 +31,7 @@ const App: React.FC = () => {
   const manifestoRef = useRef<HTMLElement>(null);
   const peopleRef = useRef<HTMLElement>(null);
   const dashboardRef = useRef<HTMLElement>(null);
+  const forecastRef = useRef<HTMLElement>(null);
 
   const scrollTo = (ref: React.RefObject<HTMLElement>) => {
     ref.current?.scrollIntoView({ behavior: 'smooth' });
@@ -104,6 +106,7 @@ const App: React.FC = () => {
 
         <nav className="hidden md:flex items-center gap-8 z-20 relative">
           <button onClick={() => scrollTo(dashboardRef)} className="text-white text-sm font-bold hover:text-[#8013ec] transition-colors">Panorama</button>
+          <button onClick={() => scrollTo(forecastRef)} className="text-[#ad92c9] text-sm font-bold hover:text-white transition-colors">Futuro</button>
           <button onClick={() => scrollTo(peopleRef)} className="text-[#ad92c9] text-sm font-bold hover:text-white transition-colors">Pessoas</button>
           <button onClick={() => scrollTo(manifestoRef)} className="text-[#ad92c9] text-sm font-bold hover:text-white transition-colors">Manifesto</button>
           <div className="flex items-center gap-2 px-3 py-1.5 bg-[#2a1b38] rounded-full border border-[#362348]">
@@ -202,6 +205,12 @@ const App: React.FC = () => {
       <section ref={dashboardRef} className="px-6 md:px-12 py-12 max-w-7xl mx-auto w-full scroll-mt-24">
         <h2 className="text-[#8013ec] text-2xl md:text-3xl font-black uppercase tracking-tighter mb-12 text-center">Dados Gerais sobre os 100 maiores Influenciadores da IA</h2>
         <ImpactDashboard people={people} />
+      </section>
+
+      {/* NEW: Forecast/Prediction Section */}
+      <section ref={forecastRef} className="px-6 md:px-12 py-12 max-w-7xl mx-auto w-full scroll-mt-24 bg-gradient-to-b from-[#1a1122] to-[#2a1b38]/20">
+        <h2 className="text-[#8013ec] text-2xl md:text-3xl font-black uppercase tracking-tighter mb-12 text-center">Projeções e Tendências Futuras (2026-2030)</h2>
+        <ForecastDashboard people={people} />
       </section>
 
       <section className="px-6 md:px-12 py-12 max-w-7xl mx-auto w-full scroll-mt-24">
