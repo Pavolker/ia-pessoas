@@ -136,6 +136,17 @@ const App: React.FC = () => {
               >
                 Ver todos os {people.length} perfis
               </button>
+              
+              <a
+                href="https://centauro-ia.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="centauro-btn px-8 py-4 bg-[#2a1b38] text-white rounded-2xl font-black uppercase text-sm tracking-widest hover:bg-[#8013ec] transition-all transform hover:-translate-y-1 shadow-2xl border border-[#362348] flex items-center gap-2 group"
+              >
+                <img src={centauroLogo} alt="Centauro" className="h-6 w-auto mix-blend-screen group-hover:brightness-125 transition-all" />
+                <span>Centauro</span>
+              </a>
+
               <div className="flex bg-[#2a1b38] rounded-2xl p-1.5 border border-[#362348]">
                 <button
                   onClick={() => setViewMode('grid')}
